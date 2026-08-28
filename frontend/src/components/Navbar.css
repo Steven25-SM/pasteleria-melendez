@@ -1,0 +1,167 @@
+/* GENERAL */
+.navbar {
+  width: 100%;
+  background: linear-gradient(90deg, #9c4500, #d88a3c);
+  padding: 10px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* LOGO + TÍTULO */
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-logo img {
+  width: 40px;
+  height: 40px;
+}
+
+/* LINKS CENTRALES */
+.nav-links {
+  display: flex;
+  gap: 25px;
+  font-size: 17px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  transition: 0.2s;
+}
+
+.nav-links a:hover {
+  opacity: 0.8;
+}
+
+/* DERECHA */
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* CARRITO */
+.nav-cart {
+  position: relative;
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -12px;
+  background: #ffef5f;
+  color: #333;
+  padding: 2px 6px;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* LOGIN / LOGOUT / USER */
+.nav-login-btn {
+  background: rgba(255,255,255,0.2);
+  padding: 7px 14px;
+  border-radius: 6px;
+  color: white;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.nav-login-btn:hover {
+  background: rgba(255,255,255,0.35);
+}
+
+.nav-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logout-btn {
+  background: #ff4d6d;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.logout-btn:hover {
+  background: #d63e57;
+}
+
+/* MOBILE MENU */
+.nav-toggle {
+  display: none;
+}
+
+.nav-toggle-label {
+  display: none;
+  font-size: 30px;
+  cursor: pointer;
+  padding: 5px;
+}
+
+/* MENÚ DESPLEGABLE */
+.nav-mobile {
+  display: none;
+  flex-direction: column;
+  width: 100%;
+  background: #d88a3c;
+  padding: 15px;
+  gap: 12px;
+}
+
+.nav-mobile a, .nav-mobile button {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+}
+
+.mobile-logout {
+  background: none;
+  border: none;
+  color: white;
+  text-align: left;
+  padding: 0;
+}
+
+@media (max-width: 900px) {
+  .nav-links,
+  .nav-right {
+    display: none;
+  }
+
+  .nav-toggle-label {
+    display: block;
+    color: white;
+  }
+
+  .nav-toggle:checked ~ .nav-mobile {
+    display: flex;
+  }
+}
