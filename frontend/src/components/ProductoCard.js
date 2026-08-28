@@ -76,7 +76,7 @@ const ProductoCard = ({ producto }) => {
             onClick={handleAgregarCarrito}
             disabled={addItemMutation.isLoading}
           >
-            {addItemMutation.isLoading ? '...' : '🛒 Agregar'}
+            {addItemMutation.isLoading ? '...' : ' Agregar'}
           </button>
         </div>
       </div>

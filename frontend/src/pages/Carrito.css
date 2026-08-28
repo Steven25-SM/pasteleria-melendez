@@ -266,6 +266,27 @@
   color: #555;
 }
 
+.btn-proceder-pago {
+  width: 100%;
+  background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
+  color: white;
+  border: none;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 1rem;
+  box-shadow: 0 6px 20px rgba(255, 107, 157, 0.3);
+
+}
+
+.btn-proceder-pago:hover {
+  background: #ff6b6b;
+  color: white;
+}
+
 .btn-proceder-compra {
   width: 100%;
   background: linear-gradient(135deg, #ff6b9d 0%, #c44569 100%);
@@ -283,7 +304,7 @@
 
 .btn-proceder-compra:hover {
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(255, 107, 157, 0.4);
+  box-shadow: 0 8px 24px rgba(237, 21, 93, 0.4);
 }
 
 .btn-seguir-comprando {
@@ -300,7 +321,7 @@
 }
 
 .btn-seguir-comprando:hover {
-  background: #ff6b9d;
+  background: #f2cb09;
   color: white;
 }
 

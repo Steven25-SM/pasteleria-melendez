@@ -1,8 +1,8 @@
 /* GENERAL */
 .navbar {
   width: 100%;
-  background: linear-gradient(90deg, #9c4500, #d88a3c);
-  padding: 10px 30px;
+  background: rgb(245, 126, 0);
+  padding: 20px 30px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -57,7 +57,7 @@
 .nav-right {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 30px;
 }
 
 /* CARRITO */
@@ -82,10 +82,10 @@
 
 /* LOGIN / LOGOUT / USER */
 .nav-login-btn {
-  background: rgba(255,255,255,0.2);
+  background: rgba(245, 244, 243, 0.795);
   padding: 7px 14px;
   border-radius: 6px;
-  color: white;
+  color: rgb(255, 123, 0);
   text-decoration: none;
   transition: 0.2s;
 }
@@ -104,7 +104,8 @@
   background: #ff4d6d;
   border: none;
   color: white;
-  padding: 6px 10px;
+  font-weight: bold;
+  padding: 15px 18px;
   border-radius: 6px;
   cursor: pointer;
   transition: 0.2s;
